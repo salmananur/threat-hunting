@@ -285,5 +285,3 @@ EmberForgeX_CL
 | Impact | T1070.001 — Clear Windows Event Logs | `wevtutil cl Security` / `wevtutil cl System` on DC |
 
 ---
-
-*Completed as part of the EMBERFORGE LIVEHunt 01 cyber range exercise.*
